@@ -1,0 +1,74 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328Pdef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\Debug\ProyectoFinal.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>ProyectoFinal.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>ProyectoFinal.map</FILE>
+  <FILE>ProyectoFinal.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <iniLCD><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>442</LINE></iniLCD>
+  <SERIAL_INIT><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>530</LINE></SERIAL_INIT>
+  <bienvenida><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>360</LINE></bienvenida>
+  <menu_loop><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>395</LINE></menu_loop>
+  <loop><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>8</LINE></loop>
+  <det_Keypad><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>12</LINE></det_Keypad>
+  <ret50mS><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>663</LINE></ret50mS>
+  <BOT1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>35</LINE></BOT1>
+  <BOT2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>201</LINE></BOT2>
+  <BOT3><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>291</LINE></BOT3>
+  <enviar_char><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>489</LINE></enviar_char>
+  <clear><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>591</LINE></clear>
+  <ACTIVAR_BOTON><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>195</LINE></ACTIVAR_BOTON>
+  <ESPERAR_BOTON_menu1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>90</LINE></ESPERAR_BOTON_menu1>
+  <BOTON1_MENU1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>102</LINE></BOTON1_MENU1>
+  <BOTON2_MENU1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>177</LINE></BOTON2_MENU1>
+  <INICIO_RECEPCION><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>114</LINE></INICIO_RECEPCION>
+  <TX><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>560</LINE></TX>
+  <ESPERAR_LINEA><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>120</LINE></ESPERAR_LINEA>
+  <LEER_BYTES><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>125</LINE></LEER_BYTES>
+  <ESPERAR_BYTE><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>127</LINE></ESPERAR_BYTE>
+  <RX><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>549</LINE></RX>
+  <FIN_LINEA><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>151</LINE></FIN_LINEA>
+  <retardo100ms><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>651</LINE></retardo100ms>
+  <soltar_exit_bot2_menu1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>181</LINE></soltar_exit_bot2_menu1>
+  <ESPERAR_BOTON_menu2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>259</LINE></ESPERAR_BOTON_menu2>
+  <BOTON1_MENU2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>268</LINE></BOTON1_MENU2>
+  <BOTON2_MENU2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>281</LINE></BOTON2_MENU2>
+  <ESPERAR_SUELTE_BOTON1_menu2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>274</LINE></ESPERAR_SUELTE_BOTON1_menu2>
+  <soltar_exit_bot2_menu2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>285</LINE></soltar_exit_bot2_menu2>
+  <SALIR_BOTON2_menu3><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>338</LINE></SALIR_BOTON2_menu3>
+  <soltar_exit_bot2_menu3><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>345</LINE></soltar_exit_bot2_menu3>
+  <retardo1s><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>612</LINE></retardo1s>
+  <ret100us><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>638</LINE></ret100us>
+  <cmd><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>569</LINE></cmd>
+  <cmd_clear_wait><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>587</LINE></cmd_clear_wait>
+  <retardo1ms><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>685</LINE></retardo1ms>
+  <retardo2ms><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>678</LINE></retardo2ms>
+  <retardo2s><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>600</LINE></retardo2s>
+  <ret2s_loop><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>603</LINE></ret2s_loop>
+  <r1s_loop><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>615</LINE></r1s_loop>
+  <retardo800ms><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>625</LINE></retardo800ms>
+  <r800_loop><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>628</LINE></r800_loop>
+  <L1><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>641</LINE></L1>
+  <r100_L><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>653</LINE></r100_L>
+  <L2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>667</LINE></L2>
+  <ret1ms_L><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>688</LINE></ret1ms_L>
+  <ret1ms_L2><FILE>C:\Users\Aracely\OneDrive\Escritorio\Semestre 7\Sistemas Programables\MicroChip\SemB2025\ProyectoFinal\main.asm</FILE><LINE>690</LINE></ret1ms_L2>
+ </LABELS>
+</ASSEMBLER_INFO>
